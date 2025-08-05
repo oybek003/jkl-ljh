@@ -1,0 +1,61 @@
+{
+  "dropdown": {
+    "en": "English",
+    "ru": "Russian",
+    "uz": "Uzbek"
+  },
+  "search": "Search food 🔎",
+  "button": "Login",
+  "h1": "Are you starving?",
+    "p": "Within a few clicks, find meals that are accessible near you",
+
+      "inputt": "Delivery",
+      "pickupt": "Pickup",
+      "searchh": "enter your address",
+      "btn3": "find food",  
+
+      "food1": "Greys Vage",
+      "time": "6 Days Remaining",
+
+            "loc":"Select location",
+            "order":"Choose order",
+            "pay":"Pay advanced",
+            "enjoy":"Enjoy meals", 
+            "p2":"Choose the location where your food will be delivered.",
+
+            "swiper":"Popular items",
+
+            "burger1":"Cheese Burger",
+            "pp":"$4.00",
+
+  "search2": "Search food",
+  "pizza": "Pizza",
+
+  "feature.discounts": "Daily\nDiscounts",
+    "feature.tracing": "Live\nTracing",
+    "feature.delivery": "Quick\nDelivery",
+    "deal.sandwiches.title": "Best deals Crispy\nSandwiches",
+    "deal.sandwiches.desc": "Enjoy the large size of sandwiches. Complete\nperfect slice of sandwiches.",
+    "proceed.to.order.button": "Proceed to order",
+    "deal.chicken.title": "Celebrate parties\nwith Fried Chicken",
+    "deal.chicken.desc": "Get the best fried chicken smeared with a lip smacking lemon chili flavor. Check out\nbest deals for fried chicken.",
+    "footer.company": "Company",
+    "footer.about": "About us",
+    "footer.team": "Team",
+    "footer.careers": "Careers",
+    "footer.blog": "Blog",
+    "footer.contact": "Contact",
+    "footer.help": "Help & Support",
+    "footer.partner": "Partner with us",
+    "footer.ride": "Ride with us",
+    "footer.legal": "Legal",
+    "footer.terms": "Terms & Conditions",
+    "footer.refund": "Refund & Cancellation",
+    "footer.privacy": "Privacy Policy",
+    "footer.cookie": "Cookie Policy",
+    "footer.follow": "Follow Us",
+    "footer.subscribe.promo": "Receive exclusive offers in your mailbox",
+    "email.placeholder": "✉️ Enter Your email",
+    "subscribe.button": "Subscribe"
+      
+  }

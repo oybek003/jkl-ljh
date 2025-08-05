@@ -1,0 +1,60 @@
+{
+  "dropdown": {
+    "en": "Inglizcha",
+    "ru": "Ruscha",
+    "uz": "O'zbekcha"
+  },
+  "search": "Ovqat qidirish 🔎",
+  "button": "Kirish",
+    "h1": "Och qolmoqdamisiz?",
+    "p": "Bir necha marta bosish orqali, sizga yaqin joylashgan ovqatlarni toping",
+
+  "inputt": "Yetkazib berish",
+  "pickupt": "Olib ketish", 
+  "searchh": "manzilingizni kiriting",
+  "btn3": "ovqat topish",
+
+  "food1": "Greys Vage",
+  "time": "6 kun qoldi",
+
+  "loc": "Joylashuvni tanlang",
+  "order": "Buyurtmani tanlang",
+  "pay": "Oldindan to'lash",
+  "enjoy": "Ovqatdan rohatlaning",
+  "p2": "Ovqat yetkazib beriladigan joyni tanlang.",
+
+  "swiper": "Mashhur mahsulotlar",
+
+  "burger1": "Pishloqli burger",
+  "pp": "$4.00",
+
+  "search2": "Ovqat qidirish",
+  "pizza": "Pizza",
+
+  "feature.discounts": "Kundalik\nChegirmalar",
+  "feature.tracing": "Jonli\nTrakking",
+  "feature.delivery": "Tez\nYetkazib berish",
+  "deal.sandwiches.title": "Eng yaxshi takliflar Xiralangan\nSendvichlar",
+  "deal.sandwiches.desc": "Katta o'lchamdagi sendvichlardan bahramand bo'ling. Mukammal sendvich bo'laklari bilan to'ldiring.",
+  "proceed.to.order.button": "Buyurtmaga o'tish",
+  "deal.chicken.title": "Bayramlarni\nQovurilgan Tovuq bilan nishonlang",
+  "deal.chicken.desc": "Eng yaxshi qovurilgan tovuqni limon chili ta'mi bilan surtilgan holda oling. Qovurilgan tovuq uchun eng yaxshi takliflarni ko'rib chiqing.",
+  "footer.company": "Kompaniya",
+  "footer.about": "Biz haqimizda",
+  "footer.team": "Jamoa",
+  "footer.careers": "Karyera",
+  "footer.blog": "Blog",
+  "footer.contact": "Aloqa",
+  "footer.help": "Yordam va Qo'llab-quvvatlash",
+  "footer.partner": "Biz bilan hamkorlik qiling",
+  "footer.ride": "Biz bilan sayohat qiling",
+  "footer.legal": "Huquqiy",
+  "footer.terms": "Shartlar va Shartlar",
+  "footer.refund": "Qaytarish va Bekor qilish",
+  "footer.privacy": "Maxfiylik Siyosati",
+  "footer.cookie": "Cookie Siyosati",
+  "footer.follow": "Bizni kuzating",
+  "footer.subscribe.promo": "Maxsus takliflarni pochta qutingizga oling",
+  "email.placeholder": "✉️ Elektron pochtangizni kiriting",
+  "subscribe.button": "Obuna bo'lish"    
+  }
